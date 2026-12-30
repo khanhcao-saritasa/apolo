@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push *)", "Bash(git tag *)", "Bash(gh *)",
+      "Bash(scripts/promote.sh *)", "Bash(./scripts/promote.sh *)",
+      "Read(./.env)", "Read(./.env.*)"
+    ]
+  }
+}

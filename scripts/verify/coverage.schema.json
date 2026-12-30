@@ -1,0 +1,4 @@
+{"type":"object","required":["rows"],"properties":{"rows":{"type":"array","items":{
+  "type":"object","required":["scenario","code","test","verdict"],"properties":{
+  "scenario":{"type":"string"},"code":{"type":"string"},"test":{"type":"string"},
+  "verdict":{"enum":["pass","fail"]}}}}}}
