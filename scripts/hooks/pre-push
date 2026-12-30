@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Reminder for your own clone only; this is not what stops the agent.
+# Install: cp scripts/hooks/pre-push .git/hooks/pre-push
+while read -r _ _ remote_ref _; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "Do not push directly to main. Merge through a PR."; exit 1
+  fi
+done

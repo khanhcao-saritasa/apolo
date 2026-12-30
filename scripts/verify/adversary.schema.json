@@ -1,0 +1,4 @@
+{"type":"object","required":["findings"],"properties":{"findings":{"type":"array","items":{
+  "type":"object","required":["severity","file","line","claim","repro"],"properties":{
+  "severity":{"enum":["blocker","minor"]},"file":{"type":"string"},"line":{"type":"integer"},
+  "claim":{"type":"string"},"repro":{"type":"string"}}}}}}

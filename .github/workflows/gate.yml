@@ -1,0 +1,11 @@
+name: gate
+on:
+  pull_request:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y jq make
+      # Install the project's toolchain here, matching Dockerfile.agent
+      - run: ./scripts/gate.sh --full
